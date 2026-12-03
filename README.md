@@ -2,6 +2,8 @@
 
 Client-side Fabric mod that automatically drinks an **Ominous Bottle** when a raid ends.
 
+Supports Minecraft **26.2** (Fabric, Java 25+).
+
 ## How it works (Boss Bar trigger)
 
 This mod watches the **raid boss bar** at the top of the screen.

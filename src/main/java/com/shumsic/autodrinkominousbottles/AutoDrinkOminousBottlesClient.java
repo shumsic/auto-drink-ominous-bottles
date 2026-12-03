@@ -118,7 +118,7 @@ victoryVisibleLastTick = victoryNow;
 
     private boolean isRaidVictoryBarVisible(Minecraft client) {
     try {
-        BossHealthOverlay hud = client.gui.getBossOverlay();
+        BossHealthOverlay hud = client.gui.hud.getBossOverlay();
         boolean sawMap = false;
 
         for (Field f : hud.getClass().getDeclaredFields()) {
